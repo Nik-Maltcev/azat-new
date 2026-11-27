@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КАРДАН ПРОМ — Ремонт, балансировка трансмиссионных карданных валов и поставка ЗЧ</title>
+  <meta name="description" content="Профессиональный ремонт и динамическая балансировка трансмиссионных карданных валов для легковых, коммерческих, грузовых авто и спецтехники. Собственный склад запчастей, гарантия 12 месяцев, доставка ТК по РФ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="topbar__item" data-cfg="address">г. Краснодар, ул. Производственная, 26/1</span>
+        <span class="topbar__item" data-cfg="schedule">Пн–Сб: 08:30 – 19:00</span>
+      </div>
+      <div class="topbar__right">
+        <a href="#b2b" class="topbar__item">Для СТО и автопарков (B2B)</a>
+        <a href="#agro-link" data-cfg-href="agroSiteUrl" class="topbar__agro" id="agroSwitchLink" title="Перейти на направление сельхозтехники">
+          <span>Карданы для сельхозтехники (ВОМ)</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand">
+        <div class="brand__mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand__title" data-cfg="brandName">КАРДАН ПРОМ</div>
+          <div class="brand__sub">Трансмиссионные карданные валы</div>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги и цены</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#catalog">Каталог ЗЧ</a>
+        <a href="#equipment">Оборудование</a>
+        <a href="#brands">По маркам</a>
+        <a href="#b2b">СТО и юрлицам</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__phone">
+          <a href="tel:+78612054080" data-cfg="phoneDisplay" data-cfg-href="phoneHref" class="header__phone-num">+7 (861) 205-40-80</a>
+          <span class="header__phone-note">● Бесплатная диагностика</span>
+        </div>
+
+        <button class="icon-btn" id="openCartBtn" aria-label="Заявка на запчасти">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge" data-count="0">0</span>
+        </button>
+
+        <button class="btn btn--primary btn--sm" data-open-modal="booking" data-modal-title="Записаться на ремонт или диагностику">
+          Записаться
+        </button>
+
+        <button class="icon-btn burger" id="mobileMenuBtn" aria-label="Меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__badge">
+            <span>★</span> Специализированный цех и склад ЗЧ • Работаем с физлицами, СТО и юрлицами
+          </div>
+          <h1 class="hero__title">
+            Ремонт, балансировка <span>трансмиссионных карданных валов</span> и поставка ЗЧ
+          </h1>
+          <p class="hero__desc">
+            Восстановим карданный вал за 1 день с экономией до 50% от цены нового узла.
+            Собственный склад комплектующих, работаем с легковыми, грузовыми авто и спецтехникой,
+            принимаем валы и отправляем запчасти ТК по всей России.
+          </p>
+
+          <div class="hero__triggers">
+            <div class="hero__trigger"><span class="hero__trigger-dot">✓</span> Бесплатная диагностика в цехе</div>
+            <div class="hero__trigger"><span class="hero__trigger-dot">✓</span> Гарантия 12 месяцев по договору</div>
+            <div class="hero__trigger"><span class="hero__trigger-dot">✓</span> Выдаём протокол балансировки</div>
+            <div class="hero__trigger"><span class="hero__trigger-dot">✓</span> 5 000+ запчастей в наличии</div>
+          </div>
+
+          <div class="hero__cta">
+            <a href="#calculator" class="btn btn--primary">Рассчитать стоимость ремонта</a>
+            <a href="#catalog" class="btn btn--outline-light">Перейти в каталог ЗЧ</a>
+          </div>
+        </div>
+
+        <!-- Quick Request Card -->
+        <div class="hero__card">
+          <h2 class="hero__card-title">Быстрый расчёт ремонта или подбора ЗЧ</h2>
+          <p class="hero__card-sub">Ответим в течение 10 минут, назовём точную цену и наличие деталей на складе.</p>
+          <form class="js-lead-form" data-source="Первый экран (Hero)">
+            <div class="field">
+              <label for="hero-type">Тип техники</label>
+              <select id="hero-type" name="vehicle" class="select">
+                <option value="Легковой / Кроссовер">Легковой / Кроссовер</option>
+                <option value="Коммерческий транспорт (ГАЗель, Sprinter, Transit)">Коммерческий транспорт</option>
+                <option value="Грузовой автомобиль (КАМАЗ, MAN, Scania, SITRAK)">Грузовой автомобиль</option>
+                <option value="Спецтехника / Промышленный вал">Спецтехника / Промышленный вал</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="hero-task">Марка авто / симптом или артикул ЗЧ</label>
+              <input id="hero-task" name="comment" type="text" class="input" placeholder="Например: Sprinter W906, вибрация на 80 км/ч" required />
+            </div>
+            <div class="field">
+              <label for="hero-phone">Телефон / WhatsApp / Telegram</label>
+              <input id="hero-phone" name="phone" type="tel" class="input" placeholder="+7 (___) ___-__-__" required />
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Получить расчёт и наличие ЗЧ</button>
+            <div class="form-consent">
+              Нажимая кнопку, вы соглашаетесь на обработку персональных данных (152-ФЗ).
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Stats Strip -->
+      <div class="hero__stats">
+        <div class="container hero__stats-grid">
+          <div class="stat-item">
+            <div class="stat-item__val">от 2–3 часов</div>
+            <div class="stat-item__lbl">Средний срок ремонта и балансировки</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__val">до 6 метров</div>
+            <div class="stat-item__lbl">Длина валов на нашем балансировочном стенде</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__val">5 000+ SKU</div>
+            <div class="stat-item__lbl">Крестовины, подвесные, шлицы, вилки на складе</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__val">Вся Россия</div>
+            <div class="stat-item__lbl">Отправка ЗЧ и приём валов через СДЭК, ДЛ, ПЭК</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Vehicle Segments -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Направления работы</div>
+            <h2 class="section-title">Работаем со всеми видами трансмиссионных карданов</h2>
+          </div>
+          <p class="section-sub">Выберите ваш тип транспорта — сразу покажем актуальные цены и наличие запчастей.</p>
+        </div>
+
+        <div class="segments-grid">
+          <div class="segment-card" data-jump-segment="legkovye">
+            <div class="segment-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg>
+            </div>
+            <h3 class="segment-card__title">Легковые и кроссоверы</h3>
+            <p class="segment-card__desc">BMW, Mercedes, VW Touareg, Audi, Toyota, Nissan, Renault Duster, Kia, Hyundai, УАЗ. Замена завальцованных крестовин и ШРУСов.</p>
+            <div class="segment-card__meta"><span>от 1 500 ₽</span><span>Смотреть цены →</span></div>
+          </div>
+
+          <div class="segment-card" data-jump-segment="kommercheskie">
+            <div class="segment-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="6" width="15" height="10" rx="2"/><path d="M16 10h4l3 3v3h-7v-6z"/><circle cx="5.5" cy="18" r="2"/><circle cx="18.5" cy="18" r="2"/></svg>
+            </div>
+            <h3 class="segment-card__title">Коммерческий транспорт</h3>
+            <p class="segment-card__desc">Mercedes Sprinter, Ford Transit, VW Crafter, Iveco Daily, Fiat Ducato, ГАЗель Next/Бизнес. Срочный ремонт без простоя.</p>
+            <div class="segment-card__meta"><span>от 2 000 ₽</span><span>Смотреть цены →</span></div>
+          </div>
+
+          <div class="segment-card" data-jump-segment="gruzovye">
+            <div class="segment-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h13v13H1z"/><path d="M14 8h5l4 4v4h-9V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3 class="segment-card__title">Грузовые автомобили</h3>
+            <p class="segment-card__desc">КАМАЗ, МАЗ, УРАЛ, MAN, Scania, Volvo, DAF, Shacman, SITRAK, HOWO. Тяжёлые 3- и 4-опорные валы, фланцы KV/DIN.</p>
+            <div class="segment-card__meta"><span>от 2 500 ₽</span><span>Смотреть цены →</span></div>
+          </div>
+
+          <div class="segment-card" data-jump-segment="spectehnika">
+            <div class="segment-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <h3 class="segment-card__title">Спецтехника и промышленные</h3>
+            <p class="segment-card__desc">JCB, CAT, Komatsu, погрузчики, автокраны, буровые, ж/д и промышленные линии. Изготовление по чертежу и образцу.</p>
+            <div class="segment-card__meta"><span>от 3 000 ₽</span><span>Смотреть цены →</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Transparent Prices -->
+    <section class="section section--surface" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Услуги и прайс-лист</div>
+            <h2 class="section-title">Прозрачные цены на ремонт и балансировку</h2>
+          </div>
+          <div class="tabs" id="serviceTabs" role="tablist">
+            <button class="tab-btn is-active" data-seg="legkovye">Легковые</button>
+            <button class="tab-btn" data-seg="kommercheskie">Коммерческие</button>
+            <button class="tab-btn" data-seg="gruzovye">Грузовые и спецтехника</button>
+          </div>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Rendered dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Symptom Diagnostics -->
+    <section class="section" id="symptoms">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Самодиагностика</div>
+            <h2 class="section-title">Что беспокоит? Определите причину по симптому</h2>
+          </div>
+          <p class="section-sub">Нажмите на ваш симптом, чтобы увидеть вероятную поломку и ориентир по ремонту.</p>
+        </div>
+
+        <div class="symptoms-box">
+          <div class="symptoms-list" id="symptomButtons">
+            <!-- Rendered by JS -->
+          </div>
+          <div class="symptom-detail" id="symptomDetail">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Calculator -->
+    <section class="section section--dark" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Онлайн-калькулятор</div>
+            <h2 class="section-title">Рассчитайте предварительную стоимость ремонта</h2>
+          </div>
+          <p class="section-sub">Укажите параметры вала и нужные работы — калькулятор посчитает ориентир по рыночному прайсу без скрытых доплат.</p>
+        </div>
+
+        <div class="calc-wrap">
+          <div class="calc-panel">
+            <div class="calc-step">
+              <div class="calc-step__title">1. Тип транспортного средства</div>
+              <div class="pill-group" id="calcVehicleGroup">
+                <button type="button" class="pill-option is-active" data-val="legkovye">Легковой / Кроссовер</button>
+                <button type="button" class="pill-option" data-val="kommercheskie">Коммерческий</button>
+                <button type="button" class="pill-option" data-val="gruzovye">Грузовой</button>
+                <button type="button" class="pill-option" data-val="spectehnika">Спецтехника</button>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <div class="calc-step__title">2. Количество опор (секций) карданного вала</div>
+              <div class="pill-group" id="calcSupportsGroup">
+                <button type="button" class="pill-option is-active" data-val="2">2-опорный</button>
+                <button type="button" class="pill-option" data-val="3">3-опорный</button>
+                <button type="button" class="pill-option" data-val="4">4-опорный</button>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <div class="calc-step__title">3. Выберите необходимые операции</div>
+              <div class="ops-grid" id="calcOpsGrid">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+          </div>
+
+          <aside class="calc-summary">
+            <div class="calc-summary__label">Ориентировочная стоимость работ</div>
+            <div class="calc-summary__total" id="calcTotal">2 500 ₽</div>
+            <div class="calc-summary__meta" id="calcTime">Срок выполнения: от 1–2 часов</div>
+            <ul class="calc-summary__list" id="calcBreakdown">
+              <!-- Breakdown rows -->
+            </ul>
+            <button type="button" class="btn btn--primary btn--block" id="calcSubmitBtn">
+              Зафиксировать расчёт и записаться
+            </button>
+            <div class="form-consent" style="color:#5a6675;">
+              Точная смета подтверждается после бесплатной дефектовки. Запчасти в наличии на складе.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spare Parts Catalog -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Собственный склад и поставка ЗЧ</div>
+            <h2 class="section-title">Каталог запчастей для карданных валов</h2>
+          </div>
+          <p class="section-sub">Поиск по артикулу, OEM-номеру, размерам (D×L) или марке техники. Отгружаем розницей и оптом по всей РФ.</p>
+        </div>
+
+        <!-- Search & Filters -->
+        <div class="catalog-toolbar">
+          <input type="search" id="catSearch" class="input" placeholder="Поиск по артикулу, OEM, размеру (напр. 30х88, Sprinter, КАМАЗ)..." />
+          <select id="catVehicleFilter" class="select">
+            <option value="all">Любой транспорт</option>
+            <option value="legkovye">Легковые и кроссоверы</option>
+            <option value="kommercheskie">Коммерческие</option>
+            <option value="gruzovye">Грузовые</option>
+            <option value="spectehnika">Спецтехника</option>
+          </select>
+          <select id="catBrandFilter" class="select">
+            <option value="all">Все бренды</option>
+          </select>
+          <select id="catDiamFilter" class="select">
+            <option value="all">Размер D (все)</option>
+          </select>
+        </div>
+
+        <!-- Category Chips -->
+        <div class="catalog-cats" id="catalogCats"></div>
+
+        <!-- Products Grid -->
+        <div class="catalog-grid" id="catalogGrid"></div>
+
+        <!-- Photo / Size Selection Banner -->
+        <div class="photo-banner">
+          <div class="photo-banner__text">
+            <h3>Не знаете точный артикул или размер детали?</h3>
+            <p>Пришлите фото узла, шильдика или замеры штангенциркулем — инженер подберёт точный оригинал или усиленный аналог за 15 минут.</p>
+          </div>
+          <button type="button" class="btn btn--primary" data-open-modal="photo">
+            Подобрать ЗЧ по фото / размерам
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipment & Balancing Protocol -->
+    <section class="section section--dark" id="equipment">
+      <div class="container equip-grid">
+        <div class="equip-media">
+          <img src="assets/balancing-stand.jpg" alt="Высокоточный балансировочный стенд для карданных валов" loading="lazy" />
+        </div>
+
+        <div>
+          <div class="section-eyebrow">Оборудование и контроль</div>
+          <h2 class="section-title">Заводская точность балансировки по ГОСТ ИСО 1940</h2>
+          <p class="section-sub">
+            Используем профессиональные дорезонансные и зарезонансные стенды для динамической балансировки 2-, 3- и 4-опорных валов длиной до 6 метров и массой до 350 кг.
+          </p>
+
+          <div class="protocol-card">
+            <div class="protocol-card__head">
+              <span>ПРИМЕР ПРОТОКОЛА БАЛАНСИРОВКИ (ВЫДАЁМ КЛИЕНТУ)</span>
+              <span style="color:#4ade80;">● ДОПУСК ПРОЙДЕН</span>
+            </div>
+            <div class="protocol-bars">
+              <div class="protocol-metric">
+                <div class="protocol-metric__lbl">Остаточный дисбаланс ДО</div>
+                <div class="protocol-metric__val protocol-metric__val--bad">48.6 г·мм (вибрация)</div>
+              </div>
+              <div class="protocol-metric">
+                <div class="protocol-metric__lbl">После балансировки на стенде</div>
+                <div class="protocol-metric__val protocol-metric__val--ok">1.4 г·мм (норма ≤ 5)</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:22px; display:flex; flex-wrap:wrap; gap:12px;">
+            <button type="button" class="btn btn--primary" data-open-modal="booking" data-modal-title="Записаться на балансировку кардана">Записаться на балансировку</button>
+            <a href="#cases" class="btn btn--outline-light">Смотреть примеры работ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brands SEO Matrix -->
+    <section class="section section--surface" id="brands">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Работаем по маркам</div>
+            <h2 class="section-title">Знаем конструкцию карданов 60+ марок техники</h2>
+          </div>
+          <div class="tabs" id="brandTabs">
+            <button class="tab-btn is-active" data-bseg="legkovye">Легковые</button>
+            <button class="tab-btn" data-bseg="kommercheskie">Коммерческие</button>
+            <button class="tab-btn" data-bseg="gruzovye">Грузовые</button>
+            <button class="tab-btn" data-bseg="spectehnika">Спецтехника</button>
+          </div>
+        </div>
+
+        <div class="brands-grid" id="brandsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Cases "Before / After" -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Наши работы</div>
+            <h2 class="section-title">Реальные кейсы: экономия до 60% против нового вала</h2>
+          </div>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card">
+            <span class="case-card__badge">Коммерческий • 3.5 часа</span>
+            <h3 class="case-card__title">Mercedes-Benz Sprinter W906</h3>
+            <div class="case-card__row"><strong>Проблема:</strong> Сильная вибрация после 70 км/ч, заклинившая завальцованная крестовина и разбитый подвесной.</div>
+            <div class="case-card__row"><strong>Выполнено:</strong> Замена 2 крестовин INA кернением, замена подвесного FAG, динамическая балансировка 3-опорного вала.</div>
+            <div class="case-card__foot"><span>Итого: 14 800 ₽</span><span style="color:var(--success);">Новый: ~65 000 ₽</span></div>
+          </article>
+
+          <article class="case-card">
+            <span class="case-card__badge">Грузовой • 5 часов</span>
+            <h3 class="case-card__title">КАМАЗ-6520 (основной вал)</h3>
+            <div class="case-card__row"><strong>Проблема:</strong> Люфт шлицевого соединения, выработка посадочных мест вилки, удар при трогании под грузом.</div>
+            <div class="case-card__row"><strong>Выполнено:</strong> Приварка новой шлицевой пары Tirsan, замена крестовин 50×155, правка и балансировка с выдачей акта.</div>
+            <div class="case-card__foot"><span>Итого: 26 400 ₽</span><span style="color:var(--success);">Новый: ~54 000 ₽</span></div>
+          </article>
+
+          <article class="case-card">
+            <span class="case-card__badge">Кроссовер • 2.5 часа</span>
+            <h3 class="case-card__title">VW Touareg / Porsche Cayenne</h3>
+            <div class="case-card__row"><strong>Проблема:</strong> Порван пыльник ШРУСа, гул и биение промежуточной опоры на 60–80 км/ч.</div>
+            <div class="case-card__row"><strong>Выполнено:</strong> Замена подвесного подшипника в сборе, установка нового ШРУСа GKN, смазка и финишная балансировка.</div>
+            <div class="case-card__foot"><span>Итого: 16 900 ₽</span><span style="color:var(--success);">Новый: ~82 000 ₽</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- B2B Section -->
+    <section class="section section--surface" id="b2b">
+      <div class="container b2b-grid">
+        <div>
+          <div class="section-eyebrow">Партнёрам B2B</div>
+          <h2 class="section-title">Особые условия для автосервисов (СТО), автопарков и снабженцев</h2>
+          <p class="section-sub">
+            Сотрудничаем с транспортными компаниями, дилерами спецтехники и СТО. Берём на себя всю сложную агрегатную часть по карданам с гарантией и полным пакетом закрывающих документов.
+          </p>
+
+          <div class="b2b-list">
+            <div class="b2b-item">
+              <strong>Договор, ЭДО, НДС / без НДС</strong>
+              <span>Безналичный расчёт, быстрое выставление счёта и актов выполненных работ.</span>
+            </div>
+            <div class="b2b-item">
+              <strong>Приоритетный ремонт для СТО</strong>
+              <span>Не занимайте подъёмник: заберём снятый вал курьером и вернём в тот же день.</span>
+            </div>
+            <div class="b2b-item">
+              <strong>Оптовые цены на склад ЗЧ</strong>
+              <span>Скидки до 20% на крестовины, подвесные, шлицевые пары, фланцы и трубы.</span>
+            </div>
+            <div class="b2b-item">
+              <strong>Доставка ТК по всей России</strong>
+              <span>Ежедневная отгрузка через СДЭК, Деловые Линии, ПЭК, Байкал-Сервис.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card" style="background:var(--dark); color:#fff;">
+          <h3 class="hero__card-title">Запросить партнёрский прайс B2B</h3>
+          <p class="hero__card-sub">Отправим оптовый прайс-лист на ЗЧ и договор для СТО / автопарка.</p>
+          <form class="js-lead-form" data-source="B2B-заявка (СТО / Юрлица)">
+            <div class="field">
+              <label for="b2b-org">Компания / СТО / ИНН</label>
+              <input id="b2b-org" name="org" type="text" class="input" placeholder="ООО «АвтоТранс» или СТО" required />
+            </div>
+            <div class="field">
+              <label for="b2b-phone">Телефон контактного лица</label>
+              <input id="b2b-phone" name="phone" type="tel" class="input" placeholder="+7 (___) ___-__-__" required />
+            </div>
+            <div class="field">
+              <label for="b2b-email">E-mail для прайс-листа</label>
+              <input id="b2b-email" name="email" type="email" class="input" placeholder="snab@company.ru" />
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Получить условия и оптовый прайс</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stages -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Простой процесс</div>
+            <h2 class="section-title">Как проходит ремонт (в цехе или через ТК)</h2>
+          </div>
+        </div>
+        <div class="stages-grid">
+          <div class="stage-card">
+            <div class="stage-card__num">01</div>
+            <h4>Заявка или звонок</h4>
+            <p>Оцениваем ориентировочную стоимость и резервируем запчасти на складе.</p>
+          </div>
+          <div class="stage-card">
+            <div class="stage-card__num">02</div>
+            <h4>Приём вала</h4>
+            <p>Привозите авто/вал к нам, вызываете курьера с СТО или отправляете ТК из любого города.</p>
+          </div>
+          <div class="stage-card">
+            <div class="stage-card__num">03</div>
+            <h4>Дефектовка — 0 ₽</h4>
+            <p>Проверяем биение, люфты, шлицы и согласовываем точную смету до начала работ.</p>
+          </div>
+          <div class="stage-card">
+            <div class="stage-card__num">04</div>
+            <h4>Ремонт и стенд</h4>
+            <p>Выполняем замену узлов, сварку и финишную динамическую балансировку.</p>
+          </div>
+          <div class="stage-card">
+            <div class="stage-card__num">05</div>
+            <h4>Выдача + гарантия</h4>
+            <p>Выдаём вал с протоколом балансировки и гарантией 12 месяцев (или отправляем ТК).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Отзывы клиентов</div>
+            <h2 class="section-title">Рейтинг 4.9 ★ на Яндекс.Картах и 2ГИС</h2>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«На Sprinter 906 началась жёсткая вибрация на 80 км/ч. Заехал утром, при мне сделали диагностику, поменяли обе крестовины и подвесной — всё было в наличии. Выдали распечатку со стенда, вибрация исчезла полностью.»</p>
+            <div class="review-card__author">Алексей В. • Mercedes Sprinter • Яндекс.Карты</div>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Сотрудничаем как СТО уже второй год. Отдаём им карданы клиентов на замену крестовин под кернение и балансировку. Ни одного возврата, всегда чётко по срокам и нормальные партнёрские цены.»</p>
+            <div class="review-card__author">Дмитрий К. • Руководитель СТО • 2ГИС</div>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Заказывали шлицевую пару и крестовины на КАМАЗ-6520 в другой регион. Подобрали по фото и размерам за 10 минут, счёт выставили с НДС, в тот же день отгрузили Деловыми Линиями.»</p>
+            <div class="review-card__author">Сергей М. • Отдел снабжения автопарка • Яндекс.Карты</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section section--dark" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Контакты и логистика</div>
+            <h2 class="section-title">Приезжайте в цех или отправляйте кардан ТК</h2>
+          </div>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <span>Телефон и мессенджеры</span>
+              <a href="tel:+78612054080" data-cfg="phoneDisplay" data-cfg-href="phoneHref">+7 (861) 205-40-80</a>
+            </div>
+            <div class="contact-row">
+              <span>Адрес цеха и склада ЗЧ</span>
+              <strong data-cfg="address">г. Краснодар, ул. Производственная, 26/1 (удобный заезд для фур)</strong>
+            </div>
+            <div class="contact-row">
+              <span>Режим работы</span>
+              <strong data-cfg="schedule">Пн–Сб: 08:30 – 19:00</strong>
+            </div>
+            <div class="contact-row">
+              <span>Электронная почта (заявки, реквизиты, чертежи)</span>
+              <a href="mailto:info@kardan-prom.ru" data-cfg="email">info@kardan-prom.ru</a>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:6px;">
+              <a href="https://wa.me/78612054080" data-cfg-href="whatsappHref" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Написать в WhatsApp</a>
+              <a href="https://t.me/kardan_prom" data-cfg-href="telegramHref" target="_blank" rel="noopener" class="btn btn--outline-light btn--sm">Написать в Telegram</a>
+            </div>
+          </div>
+
+          <div class="map-box">
+            <img src="assets/parts-showcase.jpg" alt="Склад запчастей для карданных валов" style="width:100%; max-height:220px; object-fit:cover; border-radius:10px; margin-bottom:16px;" loading="lazy" />
+            <strong style="font-size:1.05rem; margin-bottom:6px;">Сюда подключается интерактивный виджет Яндекс.Карт</strong>
+            <span style="font-size:0.86rem; color:#9aa7b8; max-width:440px;">После утверждения адреса клиента вставляем реальную карту с кнопкой «Построить маршрут» и схемой заезда для грузового транспорта.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong style="color:#fff;" data-cfg="brandName">КАРДАН ПРОМ</strong> — ремонт, балансировка трансмиссионных карданных валов и поставка ЗЧ.<br />
+        <span data-cfg="legalName">ООО «КАРДАН ПРОМ»</span> • ИНН <span data-cfg="inn">2310000000</span>
+      </div>
+      <div>
+        <a href="#agro-link" data-cfg-href="agroSiteUrl" style="color:#7ee2a8; font-weight:600;">Сельхоз-карданы и ВОМ (наш профильный сайт) ↗</a><br />
+        <span>Информация на сайте не является публичной офертой (ст. 437 ГК РФ).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-bar">
+    <a href="tel:+78612054080" data-cfg-href="phoneHref" class="btn btn--outline-light btn--sm">Позвонить</a>
+    <a href="#calculator" class="btn btn--outline-light btn--sm">Калькулятор</a>
+    <button type="button" class="btn btn--primary btn--sm" data-open-modal="booking" data-modal-title="Быстрая заявка">Заявка</button>
+  </div>
+
+  <!-- Universal Modal (Booking / Photo / Product Detail / Brand Detail / Mobile Menu) -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button type="button" class="modal__close" id="modalCloseBtn" aria-label="Закрыть">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Cart / Parts Request Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true">
+    <div class="drawer" role="dialog" aria-modal="true" aria-label="Заявка на запчасти">
+      <div class="drawer__head">
+        <strong style="font-size:1.1rem;">Заявка на запчасти</strong>
+        <button type="button" class="modal__close" style="position:static;" id="closeCartBtn" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="drawer__body" id="cartItemsContainer"></div>
+      <div class="drawer__foot" id="cartFooter"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/catalog-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
