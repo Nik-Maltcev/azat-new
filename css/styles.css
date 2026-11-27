@@ -44,7 +44,7 @@ html {
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   color: var(--text);
   background: var(--bg);
   line-height: 1.55;
@@ -1059,8 +1059,8 @@ button, input, select, textarea {
 }
 
 .product-card__sku {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-weight: 700;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 600;
   color: var(--text-muted);
   background: var(--surface-alt);
   padding: 3px 8px;
@@ -1223,8 +1223,9 @@ button, input, select, textarea {
 }
 
 .protocol-metric__val {
-  font-size: 1.25rem;
-  font-weight: 900;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1.2rem;
+  font-weight: 700;
   margin-top: 3px;
 }
 
@@ -1361,8 +1362,9 @@ button, input, select, textarea {
 }
 
 .stage-card__num {
-  font-size: 1.6rem;
-  font-weight: 900;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1.5rem;
+  font-weight: 700;
   color: var(--accent);
   line-height: 1;
   margin-bottom: 10px;
@@ -1628,6 +1630,10 @@ button, input, select, textarea {
   padding: 8px 12px;
   grid-template-columns: repeat(3, 1fr);
   gap: 8px;
+}
+
+.service-card__price, .product-card__price, .calc-summary__total, .stat-item__val, .header__phone-num {
+  font-variant-numeric: tabular-nums;
 }
 
 /* ==========================================================================
